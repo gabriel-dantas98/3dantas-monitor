@@ -77,6 +77,8 @@ Para reproduzir o ambiente da CI, use JDK 21, Android SDK 35 com Build Tools 35.
 ./gradlew :phone:assembleDebug :app:assembleDebug
 ```
 
+Para atualizar as capturas da página e as prévias do bloco a partir dos testes, rode `./scripts/previews.sh` após a suíte. Revise as imagens geradas antes de versioná-las e execute a suíte novamente para incluir os recursos no build.
+
 O primeiro comando verifica o projeto e o site, roda testes de JVM pelos scripts de shell, testes de debug e lint, e compila os APKs de release sem assinatura. O segundo gera os APKs de desenvolvimento em `phone/build/outputs/apk/debug/` e `app/build/outputs/apk/debug/`.
 
 | Canal | Pacote nos dois aparelhos |

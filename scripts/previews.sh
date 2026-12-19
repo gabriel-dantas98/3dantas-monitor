@@ -2,9 +2,7 @@
 # Execute após os testes Robolectric, sempre com dados fictícios.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-for screen in request; do
-    cp "phone/build/phone-preview/$screen.png" "docs/assets/phone-$screen.png"
-done
+cp phone/build/phone-preview/request.png docs/assets/phone-request.png
 for screen in home methods paired; do
     cp "app/build/watch-preview/$screen.png" "docs/assets/watch-$screen.png"
 done

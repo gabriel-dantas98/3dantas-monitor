@@ -138,7 +138,10 @@ public class HomeTest {
                 outline.addCircle(270,270,270,Path.Direction.CW);
                 surface.clipPath(outline);
             }
+            // Face.paint draws in a 360-unit coordinate system.
+            surface.scale(preview.getWidth()/360f,preview.getHeight()/360f);
             new Face(activity).paint(surface,demo,now,false);
+            assertEquals("The first print bar must cross the center",0xff13d271,preview.getPixel(270,222));
             save(round?"tile-round":"tile",preview);
         }
         String[] names={"printing","twins","fallback"};

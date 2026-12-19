@@ -13,6 +13,8 @@ DOCS = ROOT / "docs"
 def version(module):
     path = ROOT / module / "build.gradle"
     source = path.read_text(encoding="utf-8")
+    if re.findall(r"""^\s*applicationId\s+["']([^"']+)["']""", source, re.M) != ["br.com.gdantas.monitor"]:
+        raise SystemExit(f"Pacote de distribuição incorreto em {module}.")
     code = re.findall(r"^\s*versionCode\s+(\d+)\b", source, re.M)
     name = re.findall(r"""^\s*versionName\s+["']([^"']+)["']""", source, re.M)
     if len(code) != 1 or len(name) != 1:
@@ -36,13 +38,17 @@ class Page(HTMLParser):
                 self.links.extend(item.split()[0] for item in value.split(",") if item.strip())
 
 
-def check_page():
+def check_page(release):
     index = DOCS / "index.html"
     if not index.is_file():
         raise SystemExit("Falta a página docs/index.html.")
     page = Page()
     page.feed(index.read_text(encoding="utf-8"))
     page.close()
+    base = f"https://github.com/gabriel-dantas98/3dantas-monitor/releases/download/v{release}/"
+    for name in ("3dantas-Android.apk", "3dantas-WearOS.apk", "3dantas.owl"):
+        if base + name not in page.links:
+            raise SystemExit(f"Confira a versão de {name} na página.")
     for link in page.links:
         url = urlsplit(link)
         if url.scheme or url.netloc:
@@ -83,5 +89,7 @@ if __name__ == "__main__":
     if not (ROOT / "AGENTS.md").is_file() or not any((ROOT / ".agents").rglob("*.md")):
         raise SystemExit("Mantenha AGENTS.md e as instruções em .agents/ na raiz.")
     check_files()
-    check_page()
+    if 'a.package == "br.com.gdantas.monitor"' not in (ROOT / "oma/3dantas.owl").read_text():
+        raise SystemExit("Confira o pacote de distribuição no cartão do Oma.")
+    check_page(watch[1])
     print(f"Projeto e página verificados para a versão {watch[1]} ({watch[0]}).")
