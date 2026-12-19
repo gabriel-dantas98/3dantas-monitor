@@ -1,0 +1,62 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/widget_background"
+    android:paddingHorizontal="14dp" android:paddingVertical="7dp">
+    <LinearLayout android:id="@+id/widget_a2l_row" style="@style/WidgetLine">
+        <ImageView android:id="@+id/widget_a2l_icon" style="@style/WidgetPrinter"
+            android:src="@drawable/a2l" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:id="@+id/widget_a2l_name" style="@style/WidgetText.Name"
+                    android:text="@string/widget_a2l" />
+                <TextView android:id="@+id/widget_a2l_state" style="@style/WidgetText.Status" />
+                <TextView android:id="@+id/widget_a2l_percent" style="@style/WidgetText"
+                    android:textColor="#F4F7F5" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <ProgressBar android:id="@+id/widget_a2l_bar" style="@style/WidgetBar"
+                    android:layout_marginVertical="3dp" />
+                <TextView android:id="@+id/widget_a2l_time" style="@style/WidgetText.Time"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/widget_divider" android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="#29312F" android:importantForAccessibility="no" />
+    <LinearLayout android:id="@+id/widget_mini_row" style="@style/WidgetLine">
+        <ImageView android:id="@+id/widget_mini_icon" style="@style/WidgetPrinter"
+            android:src="@drawable/mini" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:id="@+id/widget_mini_name" style="@style/WidgetText.Name"
+                    android:text="@string/widget_mini" />
+                <TextView android:id="@+id/widget_mini_state" style="@style/WidgetText.Status" />
+                <TextView android:id="@+id/widget_mini_percent" style="@style/WidgetText"
+                    android:textColor="#F4F7F5" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <ProgressBar android:id="@+id/widget_mini_bar" style="@style/WidgetBar"
+                    android:layout_marginVertical="3dp" />
+                <TextView android:id="@+id/widget_mini_time" style="@style/WidgetText.Time"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/widget_read" style="@style/WidgetText"
+            android:layout_width="0dp" android:layout_weight="1" android:gravity="center"
+            android:textColor="#8CCFFF" android:textSize="11sp"
+            android:text="@string/widget_sign_in" />
+        <TextView android:id="@+id/widget_next" style="@style/WidgetText"
+            android:gravity="center" android:paddingHorizontal="8dp" android:minHeight="24dp"
+            android:visibility="gone" android:textColor="#53DF95" android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>

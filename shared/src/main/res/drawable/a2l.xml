@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="84dp" android:height="84dp"
+    android:viewportWidth="168" android:viewportHeight="168">
+    <path android:fillColor="#949DA6" android:pathData="M44 62C43 17 78 0 109 6Q151 13 151 67V109H146V67Q147 17 108 11C78 6 49 26 49 62Z" />
+    <path android:fillColor="#737B84" android:pathData="M31 28H137Q144 28 144 35V122H132V36H42V119H31Z" />
+    <path android:fillColor="#DCE1E5" android:pathData="M18 124V26Q18 17 27 17H134Q143 17 143 26V123H130V29H31V124Z" />
+    <path android:fillColor="#697683" android:pathData="M48 20H115V25H48Z M22 34H26V119H22Z M134 34H138V119H134Z"/>
+    <path android:fillColor="#949DA6" android:pathData="M14 49h129q7 0 7 7v1q0 7 -7 7h-129q-7 0 -7 -7v-1q0 -7 7 -7Z" />
+    <path android:fillColor="#E6EAED" android:pathData="M15 49h127q4 0 4 4v0q0 4 -4 4h-127q-4 0 -4 -4v-0q0 -4 4 -4Z" />
+    <path android:fillColor="#525D66" android:pathData="M19 55h5q1 0 1 1v1q0 1 -1 1h-5q-1 0 -1 -1v-1q0 -1 1 -1Z" />
+    <path android:fillColor="#525D66" android:pathData="M33 55h5q1 0 1 1v1q0 1 -1 1h-5q-1 0 -1 -1v-1q0 -1 1 -1Z" />
+    <path android:fillColor="#525D66" android:pathData="M47 55h5q1 0 1 1v1q0 1 -1 1h-5q-1 0 -1 -1v-1q0 -1 1 -1Z" />
+    <path android:fillColor="#525D66" android:pathData="M61 55h5q1 0 1 1v1q0 1 -1 1h-5q-1 0 -1 -1v-1q0 -1 1 -1Z" />
+    <path android:fillColor="#525D66" android:pathData="M75 55h5q1 0 1 1v1q0 1 -1 1h-5q-1 0 -1 -1v-1q0 -1 1 -1Z" />
+    <path android:fillColor="#525D66" android:pathData="M89 55h5q1 0 1 1v1q0 1 -1 1h-5q-1 0 -1 -1v-1q0 -1 1 -1Z" />
+    <path android:fillColor="#525D66" android:pathData="M103 55h5q1 0 1 1v1q0 1 -1 1h-5q-1 0 -1 -1v-1q0 -1 1 -1Z" />
+    <path android:fillColor="#525D66" android:pathData="M117 55h5q1 0 1 1v1q0 1 -1 1h-5q-1 0 -1 -1v-1q0 -1 1 -1Z" />
+    <path android:fillColor="#525D66" android:pathData="M131 55h5q1 0 1 1v1q0 1 -1 1h-5q-1 0 -1 -1v-1q0 -1 1 -1Z" />
+    <path android:fillColor="#E6BE7D" android:pathData="M78 65h16l-8 10Z" />
+    <path android:fillColor="#737B84" android:pathData="M77 41h23q6 0 6 6v15q0 6 -6 6h-23q-6 0 -6 -6v-15q0 -6 6 -6Z" />
+    <path android:fillColor="#EFF1F2" android:pathData="M75 38h21q5 0 5 5v18q0 5 -5 5h-21q-5 0 -5 -5v-18q0 -5 5 -5Z" />
+    <path android:fillColor="#404851" android:pathData="M77 52a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" />
+    <path android:fillColor="#737B84" android:pathData="M82 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z" />
+    <path android:fillColor="#53575B" android:pathData="M23 147h15q3 0 3 3v9q0 3 -3 3h-15q-3 0 -3 -3v-9q0 -3 3 -3Z" />
+    <path android:fillColor="#53575B" android:pathData="M106 147h16q3 0 3 3v9q0 3 -3 3h-16q-3 0 -3 -3v-9q0 -3 3 -3Z" />
+    <path android:fillColor="#687076" android:pathData="M15 133L53 113H154V138L118 157H15Z" />
+    <path android:fillColor="#ACB5BA" android:pathData="M15 133L53 113H154L118 133Z" />
+    <path android:fillColor="#DFE2E3" android:pathData="M18 133h98q3 0 3 3v18q0 3 -3 3h-98q-3 0 -3 -3v-18q0 -3 3 -3Z" />
+    <path android:fillColor="#ACB5BA" android:pathData="M14 117l16 -9h97v7l-16 9h-97Z" />
+    <path android:fillColor="#53575B" android:pathData="M111 117l16 -9v7l-16 9Z" />
+    <path android:fillColor="#E6CCA2" android:pathData="M14 117l16 -9h97l-16 9Z" />
+    <path android:fillColor="#B8A47E" android:pathData="M14 117h97v4h-97Z" />
+    <path android:fillColor="#FFB940" android:pathData="M64 87l22 7v15l-22 -7Z" />
+    <path android:fillColor="#D58012" android:pathData="M86 94l22 -8v15l-22 8Z" />
+    <path android:fillColor="#FFE297" android:pathData="M64 87l22 -8l22 7l-22 8Z" />
+    <path android:fillColor="#737B84" android:pathData="M121 122h31q4 0 4 4v14q0 4 -4 4h-31q-4 0 -4 -4v-14q0 -4 4 -4Z" />
+    <path android:fillColor="#161B22" android:pathData="M119 120h31q4 0 4 4v14q0 4 -4 4h-31q-4 0 -4 -4v-14q0 -4 4 -4Z" />
+    <path android:fillColor="#85D8F9" android:pathData="M122 125h23q2 0 2 2v0q0 2 -2 2h-23q-2 0 -2 -2v-0q0 -2 2 -2Z" />
+    <path android:fillColor="#6D838C" android:pathData="M121 132h19q1 0 1 1v1q0 1 -1 1h-19q-1 0 -1 -1v-1q0 -1 1 -1Z" />
+</vector>

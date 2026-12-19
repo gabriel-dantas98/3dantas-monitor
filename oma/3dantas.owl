@@ -1,0 +1,41 @@
+widget "3dantas" {
+  meta { owl: 11 }
+  size: 4x2
+  source apps = android.apps
+  let panel = find(apps, a => a.package == "br.com.gdantas.monitor" && !a.profile)
+  state printers = []
+  on panel.key first { printers = shortcuts(panel.key) }
+  every 20s { printers = shortcuts(panel.key) }
+  onTap: open(panel.key)
+  Column {
+    fill: true
+    justify: center
+    gap: 6
+    if !len(printers) {
+      Text { text: "3dantas"; color: muted }
+    }
+    for p in printers.take(2) {
+      let parts = split(p.name, " · ")
+      let status = parts[1] || "—"
+      Row {
+        fill: width
+        align: center
+        gap: 8
+        Image { src: p.icon; size: 30; fit: contain }
+        Column {
+          weight: 1
+          gap: 3
+          Row {
+            fill: width
+            align: center
+            Text { text: parts[0]; weight: 1; fontSize: 13; bold: true }
+            Text { text: status; color: green; fontSize: 13; bold: true }
+          }
+          if endsWith(status, "%") {
+            Progress { value: replace(status, "%", "") * 1; height: 3; color: green }
+          }
+        }
+      }
+    }
+  }
+}

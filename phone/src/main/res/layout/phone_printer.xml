@@ -1,0 +1,34 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="14dp" android:orientation="vertical"
+    android:background="@drawable/printer_card" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+        <ImageView android:id="@+id/printer_image" android:layout_width="78dp"
+            android:layout_height="82dp" android:layout_marginEnd="14dp"
+            android:importantForAccessibility="no" android:scaleType="fitCenter"/>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:id="@+id/printer_name" style="@style/Body" android:accessibilityHeading="true"
+                android:textColor="#F5F7F6" android:textStyle="bold" android:textSize="21sp"/>
+            <TextView android:id="@+id/printer_state" style="@style/Body"
+                android:textSize="16sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/printer_eta" style="@style/Body"
+                android:textSize="14sp" android:textColor="#E0E8E4" android:visibility="gone"/>
+            <TextView android:id="@+id/printer_time" style="@style/Body" android:textSize="13sp"/>
+            <LinearLayout android:id="@+id/printer_colors" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="horizontal"
+                android:layout_marginTop="8dp" android:visibility="gone"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/meter" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:gravity="center_vertical"
+        android:layout_marginTop="10dp" android:visibility="gone">
+        <ProgressBar android:id="@+id/printer_progress" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="12dp"
+            android:indeterminate="false" android:max="100" android:saveEnabled="false"
+            android:importantForAccessibility="no" android:progressBackgroundTint="#46504D"/>
+        <TextView android:id="@+id/printer_percent" style="@style/Body" android:layout_width="wrap_content"
+            android:layout_marginStart="12dp" android:fontFamily="sans-serif-medium" android:textColor="#F5F7F6"/>
+    </LinearLayout>
+</LinearLayout>

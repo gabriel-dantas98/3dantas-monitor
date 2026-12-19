@@ -1,0 +1,21 @@
+<resources>
+    <string name="widget_description">Veja o estado das impressoras, o progresso e o tempo restante.</string>
+    <string name="widget_page">%1$d/%2$d  ›</string>
+    <string name="widget_next">Página %1$d de %2$d. Ver próximas impressoras.</string>
+    <string name="widget_pin_help">Segure uma área livre da tela inicial e procure 3dantas em Widgets. Você também pode arrastar o ícone do app para a tela inicial.</string>
+    <string name="widget_sign_in">Toque para entrar</string>
+    <string name="widget_read">Última leitura %1$s</string>
+    <string name="widget_loading">Atualizando…</string>
+    <string name="widget_notice">Ver aviso</string>
+    <string name="widget_waiting">Aguardando leitura</string>
+    <string name="widget_old">Leitura antiga</string>
+    <string name="widget_unknown">Sem dados</string>
+    <string name="widget_printing">Imprimindo</string>
+    <string name="widget_paused">Em pausa</string>
+    <string name="widget_finished">Concluída</string>
+    <string name="widget_idle">Livre</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_failed">Falha</string>
+    <string name="widget_finishing">Finalizando</string>
+    <string name="widget_with_status">%1$s · %2$s</string>
+</resources>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3dantas Monitor · Bambu Lab no Android e Wear OS</title>
+<meta name="description" content="Acompanhe impressões 3D no celular e no relógio. Veja o progresso, o horário previsto e os alertas no pulso. Experimente a demonstração e baixe os APKs.">
+<meta name="theme-color" content="#f6f8f4">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#inicio"><img src="assets/mark.svg" width="39" height="39" alt="">3dantas <span>Monitor</span></a>
+  <nav aria-label="Navegação"><a href="#instalar">Instalação</a><a href="#duvidas">Dúvidas</a>
+  <a class="github" href="https://github.com/gabriel-dantas98/3dantas-monitor">GitHub <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="inicio">
+  <section class="wrap hero" aria-label="3dantas Monitor">
+    <div class="intro">
+      <div class="eyebrow"><span></span> Android &amp; Wear OS <b>/</b> v0.4.0</div>
+      <h1>Sua impressão<br> <em>no pulso.</em></h1>
+      <p>Veja o progresso das suas Bambu Lab e a que horas cada peça fica pronta. O relógio pode vibrar quando a impressão terminar, pausar ou falhar.</p>
+      <div class="actions">
+        <a class="primary" href="#instalar"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Baixar APKs</a>
+        <button type="button" id="play"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 2L18 10L5 18Z"/></svg><span>Ver conexão</span></button>
+      </div>
+    </div>
+    <div class="stage" id="demo">
+      <div class="orbit" aria-hidden="true"></div>
+      <div class="rig">
+        <div class="phone"><div class="screen"><img id="phone" src="assets/phone-dashboard.png" alt="Painel do Android com duas impressoras. A2L em 68% e A1 mini pronta."></div></div>
+        <div class="watch">
+          <div class="band"></div><i></i><i></i>
+          <div class="case"><div><img id="watch" src="assets/watch-printing.png" alt="Bloco do Wear OS com previsão para 10h57."></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="track" aria-label="Etapas da demonstração" role="group">
+        <button type="button" data-step="0"><span>01</span>Entrar</button>
+        <button type="button" data-step="1"><span>02</span>Conectar</button>
+        <button type="button" data-step="2"><span>03</span>Confirmar</button>
+        <button type="button" data-step="3" aria-pressed="true"><span>04</span>Monitorar</button>
+      </div>
+      <div class="caption"><p id="caption" aria-live="polite">A A2L está em 68%. A previsão de término é 10h57.</p><small>DEMO · DADOS SIMULADOS</small></div>
+    </div>
+  </section>
+  <section id="instalar">
+    <div class="wrap install">
+      <div><div class="eyebrow">Versão 0.4.0</div>
+        <h2>Escolha onde<br>acompanhar.</h2>
+        <p>Use cada app sozinho ou instale os dois para entrar pelo celular. Confira a assinatura e os arquivos na <a href="https://github.com/gabriel-dantas98/3dantas-monitor/releases/tag/v0.4.0">primeira release</a>.</p>
+      </div>
+      <div class="files">
+        <a href="https://github.com/gabriel-dantas98/3dantas-monitor/releases/download/v0.4.0/3dantas-Android.apk"><strong>Android</strong><small>Celular · Android 11+</small><b>APK ↓</b></a>
+        <a href="https://github.com/gabriel-dantas98/3dantas-monitor/releases/download/v0.4.0/3dantas-WearOS.apk"><strong>Wear OS</strong><small>Relógio · API 30+</small><b>APK ↓</b></a>
+        <a href="https://github.com/gabriel-dantas98/3dantas-monitor/releases/download/v0.4.0/3dantas.owl"><strong>Oma Launcher</strong><small>Cartão opcional · 4 × 2</small><b>OWL ↓</b></a>
+      </div>
+    </div>
+  </section>
+  <section class="wrap faq" id="duvidas">
+    <h2>Antes de instalar</h2>
+    <div>
+    <details open><summary>Como instalo no relógio?</summary><p>Transfira o APK do Wear OS para o relógio e abra o arquivo nele ou use o ADB. No relógio, escolha “Entrar com Bambu” e “Entrar pelo celular”. Abra “Conectar relógio” no painel do celular pareado. Mantenha os dois apps abertos e confirme o envio em até dois minutos. <a href="https://github.com/gabriel-dantas98/3dantas-monitor#instalação">Ver o passo a passo</a>.</p></details>
+    <details><summary>Quem recebe os dados da conta?</summary><p>Os apps consultam a Bambu Cloud global diretamente. A sessão fica cifrada no aparelho em que você decidir salvá-la. O monitor só consulta as impressoras, mas a sessão da Bambu pode permitir outras ações. Para conectar pelo celular, confirme apenas pedidos iniciados por você. A demonstração desta página funciona sem login.</p></details>
+    <details><summary>Em quais aparelhos foi testado?</summary><p>Os protótipos foram testados em um Xiaomi 12 com Android 15 e um Galaxy Watch4, com uma A2L e uma A1 mini. A v0.4.0 passou por testes locais com dados simulados. Ela usa um novo pacote e exige uma nova entrada na conta.</p></details>
+    <details><summary>Os alertas são imediatos?</summary><p>O relógio verifica periodicamente as impressões detectadas. O sistema pode adiar as consultas em segundo plano. Confira o horário da última leitura e abra o painel para atualizar quando precisar.</p></details>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><a class="brand" href="#inicio"><img src="assets/mark.svg" alt="" width="30" height="30">3dantas</a><span>Projeto independente, sem vínculo com a Bambu Lab.</span><a href="https://github.com/gabriel-dantas98/3dantas-monitor/issues">Relatar problema ↗</a></footer>
+</body></html>

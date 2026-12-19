@@ -1,0 +1,27 @@
+<resources>
+    <style name="PhoneTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#121415</item>
+        <item name="android:statusBarColor">#121415</item>
+        <item name="android:navigationBarColor">#121415</item>
+        <item name="android:colorAccent">#13D271</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColorPrimary">#F5F7F6</item>
+    </style>
+    <style name="Body" parent="@android:style/Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">#BCC5C0</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+    <style name="Action" parent="@android:style/Widget.Material.Button.Borderless">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">#8CCFFF</item>
+    </style>
+</resources>

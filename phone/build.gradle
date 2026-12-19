@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.com.gdantas.watch'
+    compileSdk 35
+    buildTypes { debug { applicationIdSuffix '.debug' } }
+    defaultConfig {
+        applicationId 'br.com.gdantas.monitor'
+        minSdk 30
+        targetSdk 35
+        versionCode 7
+        versionName "0.4.0"
+    }
+    sourceSets {
+        main {
+            java.srcDir '../shared/src/main/java'
+            res.srcDir '../shared/src/main/res'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+            all { task ->
+                task.systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+            }
+        }
+    }
+}
+
+dependencies {
+    implementation 'org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.2.5'
+    implementation 'com.google.android.gms:play-services-wearable:19.0.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.18.1'
+}

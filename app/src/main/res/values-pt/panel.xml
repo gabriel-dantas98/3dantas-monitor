@@ -1,0 +1,12 @@
+<resources>
+    <string name="panel_demo">Demonstração</string>
+    <string name="panel_back">Toque para voltar</string>
+    <string name="panel_loading">Atualizando…</string>
+    <string name="panel_notice">Ver aviso</string>
+    <string name="panel_open">Abrir app</string>
+    <string name="panel_read">Lido %1$s</string>
+    <string name="panel_sign_in">Demo · Entrar ›</string>
+    <string name="panel_options">Opções ›</string>
+    <string name="panel_row">%1$s, %2$s, %3$s</string>
+    <string name="panel_demo_row">Demonstração. %1$s</string>
+</resources>

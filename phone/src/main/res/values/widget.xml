@@ -1,0 +1,24 @@
+<resources>
+    <string name="widget_name" translatable="false">3dantas</string>
+    <string name="widget_a2l" translatable="false">A2L</string>
+    <string name="widget_mini" translatable="false">A1 mini</string>
+    <string name="widget_description">Check your printers, print progress and time remaining.</string>
+    <string name="widget_page">%1$d/%2$d  ›</string>
+    <string name="widget_next">Page %1$d of %2$d. Show next printers.</string>
+    <string name="widget_pin_help">Touch and hold an empty area of your home screen and look for 3dantas in Widgets. You can also drag the app icon to your home screen.</string>
+    <string name="widget_sign_in">Tap to sign in</string>
+    <string name="widget_read">Last reading %1$s</string>
+    <string name="widget_loading">Updating…</string>
+    <string name="widget_notice">Check app</string>
+    <string name="widget_waiting">Waiting for a reading</string>
+    <string name="widget_old">Out of date</string>
+    <string name="widget_unknown">No data</string>
+    <string name="widget_printing">Printing</string>
+    <string name="widget_paused">Paused</string>
+    <string name="widget_finished">Done</string>
+    <string name="widget_idle">Idle</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_failed">Failed</string>
+    <string name="widget_finishing">Finishing</string>
+    <string name="widget_with_status">%1$s · %2$s</string>
+</resources>

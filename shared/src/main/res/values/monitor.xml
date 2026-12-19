@@ -1,0 +1,7 @@
+<resources>
+  <string name="feed_models">No matching printers.</string>
+  <string name="feed_error">Could not reach Bambu.</string>
+  <string name="feed_session">Session unavailable. Sign in again.</string>
+  <string name="feed_partial">Partial data. Waiting for printer telemetry.</string>
+  <string name="feed_progress">Waiting for the first percentage update.</string>
+</resources>

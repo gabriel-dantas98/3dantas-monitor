@@ -1,0 +1,15 @@
+<resources>
+    <string name="cloud_challenge">A Bambu pediu outra verificação. Confira a conta no Handy.</string>
+    <string name="cloud_code">Digite os seis números do código.</string>
+    <string name="cloud_uid">A Bambu não informou o usuário de telemetria.</string>
+    <string name="cloud_email">Confira o endereço de e-mail.</string>
+    <string name="cloud_session">Sessão indisponível. Entre de novo.</string>
+    <string name="cloud_rejected">Solicitação recusada pela Bambu. Confira a conta e o código.</string>
+    <string name="cloud_network">Falha de conexão com a Bambu Cloud.</string>
+    <string name="cloud_unconfirmed">Envio sem confirmação. Se recebeu o e-mail, toque em %1$s.</string>
+    <string name="cloud_invalid">Resposta inesperada da Bambu Cloud.</string>
+    <string name="cloud_unauthorized">Sessão ou código inválido. Entre de novo.</string>
+    <string name="cloud_forbidden">A Bambu recusou o acesso deste cliente.</string>
+    <string name="cloud_limit">Limite de consultas atingido. Aguarde antes de tentar.</string>
+    <string name="cloud_http">A Bambu não aceitou a solicitação.</string>
+</resources>

@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'br.com.gdantas.watch'
+    compileSdk 35
+    buildTypes { debug { applicationIdSuffix '.debug' } }
+    sourceSets.main.java.srcDir '../shared/src/main/java'
+    sourceSets.main.res.srcDir '../shared/src/main/res'
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+            all { task ->
+                task.systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+                task.systemProperty 'watch.preview', project.hasProperty('watchPreview').toString()
+                if (project.hasProperty('watchPreview')) {
+                    task.outputs.upToDateWhen { false }
+                    task.jvmArgs '--add-exports=java.desktop/sun.awt=ALL-UNNAMED',
+                        '--add-exports=java.base/sun.reflect.misc=ALL-UNNAMED',
+                        '--add-exports=java.base/sun.security.action=ALL-UNNAMED',
+                        '--add-exports=java.desktop/sun.swing=ALL-UNNAMED',
+                        '--add-exports=java.desktop/sun.lwawt.macosx=ALL-UNNAMED'
+                }
+            }
+        }
+    }
+    defaultConfig {
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+        applicationId 'br.com.gdantas.monitor'
+        minSdk 30
+        targetSdk 35
+        versionCode 7
+        versionName "0.4.0"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+dependencies {
+    implementation 'com.google.android.gms:play-services-wearable:19.0.0'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test.uiautomator:uiautomator:2.3.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.18.1'
+    testImplementation 'org.robolectric:simulator:4.18.1'
+    implementation 'androidx.wear.tiles:tiles:1.4.1'
+    implementation 'androidx.wear.protolayout:protolayout:1.2.1'
+    implementation 'org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.2.5'
+    implementation 'com.google.guava:guava:33.3.1-android'
+}

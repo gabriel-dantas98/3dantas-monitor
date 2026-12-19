@@ -1,0 +1,15 @@
+<resources>
+    <string name="cloud_challenge">Bambu needs another verification step. Check your account in Handy.</string>
+    <string name="cloud_code">Enter the six-digit code.</string>
+    <string name="cloud_uid">Bambu did not provide a monitoring ID.</string>
+    <string name="cloud_email">Check your email address.</string>
+    <string name="cloud_session">Session unavailable. Sign in again.</string>
+    <string name="cloud_rejected">Bambu declined the request. Check your account and code.</string>
+    <string name="cloud_network">Could not connect to Bambu Cloud.</string>
+    <string name="cloud_unconfirmed">Delivery unconfirmed. If the email arrived, tap %1$s.</string>
+    <string name="cloud_invalid">Unexpected response from Bambu Cloud.</string>
+    <string name="cloud_unauthorized">Invalid session or code. Sign in again.</string>
+    <string name="cloud_forbidden">Bambu denied access to this app.</string>
+    <string name="cloud_limit">Too many requests. Wait before trying again.</string>
+    <string name="cloud_http">Bambu did not accept the request.</string>
+</resources>

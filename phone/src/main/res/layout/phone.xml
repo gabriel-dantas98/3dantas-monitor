@@ -1,0 +1,69 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:clipToPadding="false" android:scrollbars="none">
+    <LinearLayout android:id="@+id/content" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical"
+        android:paddingStart="24dp" android:paddingEnd="24dp"
+        android:paddingTop="20dp" android:paddingBottom="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+            <ImageView android:layout_width="38dp" android:layout_height="38dp"
+                android:src="@drawable/logo" android:importantForAccessibility="no"/>
+            <TextView style="@style/Body" android:layout_width="0dp" android:layout_weight="1"
+                android:text="@string/brand" android:textSize="21sp"
+                android:textStyle="bold" android:textColor="#F5F7F6"/>
+            <ImageView android:id="@+id/watch_icon" android:layout_width="84dp" android:layout_height="68dp"
+                android:src="@drawable/watch" android:importantForAccessibility="no"/>
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginVertical="22dp" android:background="#33413A"/>
+        <TextView android:id="@+id/step" style="@style/Body" android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.10" android:textColor="#4BE395" android:textSize="12sp"/>
+        <TextView android:id="@+id/title" style="@style/Body" android:textSize="30sp"
+            android:textStyle="bold" android:letterSpacing="-0.02" android:accessibilityHeading="true"
+            android:textColor="#F5F7F6" android:layout_marginTop="8dp"/>
+        <TextView android:id="@+id/intro" style="@style/Body" android:layout_marginTop="8dp"/>
+        <TextView android:id="@+id/label" style="@style/Body" android:layout_marginTop="24dp"
+            android:labelFor="@+id/input" android:text="@string/email_label" android:fontFamily="sans-serif-medium" android:textColor="#F5F7F6"/>
+        <EditText android:id="@id/input" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:minHeight="58dp" android:padding="16dp"
+            android:textSize="18sp" android:textColorHint="#A0AAA6" android:background="@drawable/email_field"
+            android:inputType="textEmailAddress" android:imeOptions="actionDone|flagNoPersonalizedLearning"
+            android:singleLine="true" android:saveEnabled="false" android:importantForAutofill="noExcludeDescendants"
+            android:importantForContentCapture="noExcludeDescendants"/>
+        <TextView android:id="@+id/notice" style="@style/Body" android:layout_marginTop="10dp"
+            android:textSize="14sp" android:visibility="gone" android:accessibilityLiveRegion="polite"/>
+        <LinearLayout android:id="@+id/dashboard" android:orientation="vertical"
+            android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@+id/printer_list" android:orientation="vertical"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/refresh" style="@style/Action" android:text="@string/phone_refresh"
+                android:layout_marginTop="20dp" android:background="@drawable/primary"
+                android:textColor="#071B11" android:textStyle="bold"/>
+            <Button android:id="@+id/add_widget" style="@style/Action"
+                android:layout_marginTop="4dp" android:text="@string/phone_add_widget"/>
+        </LinearLayout>
+        <Button android:id="@+id/use_phone" style="@style/Action" android:visibility="gone"
+            android:text="@string/use_phone" android:layout_marginTop="18dp"
+            android:background="@drawable/primary" android:textColor="#071B11" android:textStyle="bold"/>
+        <TextView android:id="@+id/pair_clock" style="@style/Body" android:visibility="gone"
+            android:layout_marginTop="16dp" android:fontFamily="monospace"
+            android:textSize="15sp" android:textColor="#BCC5C0" android:minHeight="28dp"/>
+        <TextView android:id="@+id/link_status" style="@style/Body" android:layout_marginTop="12dp"
+            android:textColor="#9FCABD" android:textSize="14sp" android:accessibilityLiveRegion="polite"/>
+        <Button android:id="@+id/retry" style="@style/Action" android:text="@string/retry"
+            android:visibility="gone"/>
+        <Button android:id="@+id/send_watch" style="@style/Action" android:visibility="gone"
+            android:text="@string/phone_pair"/>
+        <Button android:id="@+id/leave_pair" style="@style/Action" android:visibility="gone"
+            android:layout_marginTop="8dp" android:text="@string/back_panel"/>
+        <Button android:id="@+id/sign_out" style="@style/Action" android:visibility="gone"
+            android:textColor="#BBC4BE" android:text="@string/phone_sign_out"/>
+        <Button android:id="@+id/primary" style="@style/Action"
+            android:layout_marginTop="22dp" android:background="@drawable/primary"
+            android:textColor="#071B11" android:textStyle="bold"/>
+        <Button android:id="@+id/secondary" style="@style/Action" android:layout_marginTop="4dp"/>
+        <TextView android:id="@+id/privacy" style="@style/Body" android:layout_marginTop="18dp"
+            android:textSize="13sp" android:textColor="#A5B0AA" android:text="@string/privacy"/>
+    </LinearLayout>
+</ScrollView>

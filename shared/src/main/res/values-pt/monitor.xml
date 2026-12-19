@@ -1,0 +1,7 @@
+<resources>
+  <string name="feed_models">Nenhuma impressora reconhecida.</string>
+  <string name="feed_error">Não foi possível consultar a Bambu.</string>
+  <string name="feed_session">Sessão indisponível. Entre de novo.</string>
+  <string name="feed_partial">Dados parciais. Aguardando a impressora.</string>
+  <string name="feed_progress">Aguardando a primeira porcentagem da impressora.</string>
+</resources>
